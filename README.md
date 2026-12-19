@@ -1,0 +1,1 @@
+Simply choose the screen resolution that works for you and replace the files located at Steam\steamapps\common\Deep Dish Dungeon\Deep Dish Dungeon_Data\ with the ones from the archive.
